@@ -2,6 +2,8 @@
 # 80cm 3D-Printed F-35 EDF RC Jet
 
 An 80cm wingspan 3D-printed F-35 RC fighter jet powered by a **50mm 4300KV EDF** with a **60A ESC** and **4S LiPo (~1300–1500mAh)** battery. The design integrates **retractable landing gear**, a **servo-actuated internal ventral payload bay** for releasing lightweight 3D-printed pods, and **ESP32-S3 + MPU-6050** flight stabilization driving **8x SG90 micro servos**.
+![80cm 3D-Printed F-35 EDF RC Jet](Images/1796625292873.jpg)
+![80cm 3D-Printed F-35 EDF RC Jet on Landing Gear](Images/1796626345950.jpg)
 
 ## Key Features & Architecture
 - **Airframe:** ~80cm 3D-printed F-35 geometry printed with `PLA+ / LW-PLA` filament.
