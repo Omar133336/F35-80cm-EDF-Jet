@@ -1,0 +1,11 @@
+Item,Quantity,Estimated_Price_USD,Link,Notes
+RCXAZ 50mm 2627-4300KV EDF + 60A ESC (XT60),1,0.00,REPLACE_WITH_PRODUCT_LINK,Propulsion unit and ESC
+SG90 9g Micro Servo (180°),1,0.00 (8psc in one pack),REPLACE_WITH_PRODUCT_LINK,Control surfaces retractable gear and payload bay
+ESP32-S3,1,0.00,REPLACE_WITH_PRODUCT_LINK,Flight controller and servo/sensor interface
+Rise and Fall Frames (Retractable Landing Gear),1,0.00,REPLACE_WITH_PRODUCT_LINK,Retractable gear mechanism
+GY-521 MPU-6050 Module,1,0.00,REPLACE_WITH_PRODUCT_LINK,6-axis IMU for stabilization
+RC Transmitter & Receiver,1,0.00,REPLACE_WITH_PRODUCT_LINK,RC control link
+4S LiPo (~1300-1500mAh),1,0.00,REPLACE_WITH_PRODUCT_LINK,Main flight battery
+1kg Spool (PLA+ / LW-PLA),1,0.00,REPLACE_WITH_PRODUCT_LINK,3D printing filament for airframe
+Shipping,1,0.00,REPLACE_WITH_SHIPPING_OR_CART_LINK,Total shipping cost
+Total,1,187.83,,Total BOM cost matching Fabricate grant
