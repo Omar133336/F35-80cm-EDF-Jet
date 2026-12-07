@@ -1,11 +1,12 @@
-Item,Quantity,Estimated_Price_USD,Link,Notes
-RCXAZ 50mm 2627-4300KV EDF + 60A ESC (XT60),1,0.00,REPLACE_WITH_PRODUCT_LINK,Propulsion unit and ESC
-SG90 9g Micro Servo (180°),1,0.00 (8psc in one pack),REPLACE_WITH_PRODUCT_LINK,Control surfaces retractable gear and payload bay
-ESP32-S3,1,0.00,REPLACE_WITH_PRODUCT_LINK,Flight controller and servo/sensor interface
-Rise and Fall Frames (Retractable Landing Gear),1,0.00,REPLACE_WITH_PRODUCT_LINK,Retractable gear mechanism
-GY-521 MPU-6050 Module,1,0.00,REPLACE_WITH_PRODUCT_LINK,6-axis IMU for stabilization
-RC Transmitter & Receiver,1,0.00,REPLACE_WITH_PRODUCT_LINK,RC control link
-4S LiPo (~1300-1500mAh),1,0.00,REPLACE_WITH_PRODUCT_LINK,Main flight battery
-1kg Spool (PLA+ / LW-PLA),1,0.00,REPLACE_WITH_PRODUCT_LINK,3D printing filament for airframe
-Shipping,1,0.00,REPLACE_WITH_SHIPPING_OR_CART_LINK,Total shipping cost
-Total,1,187.83,,Total BOM cost matching Fabricate grant
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+RCXAZ 50mm 2627-4300KV + 60A ESC (XT60),Part,1,33.26,33.26,https://share.temu.com/nqbLZKZ549B,,Grant,
+SG90 9g Micro Servo (180°),Part,1,16.05,16.05,https://share.temu.com/JzM2MmORkGB,,Grant,This is a 8psc of sg90 servos in one pack
+Esp32 s3,PCB,1,4.78,4.78,https://share.temu.com/keqbkneOZ9B,,Grant,
+Rise and fall frames (Retractable) landing gear,Part,1,4.26,4.26,https://share.temu.com/8PVIFtpFlzB,,Grant,
+GY-521 MPU-6050 Module,Part,1,2.52,2.52,https://share.temu.com/FsecP5DhCKB,,Grant,
+RC Transmitter & Receiver,Part,1,49.00,49.00,https://a.aliexpress.com/_c3eQVh8D,,Grant,
+"4S LiPo (3200mh, XT60)",Part,1,47.96,47.96,https://mikroelectron.com/product/me-14708,,Grant,
+1kg Spool (PLA+ / LW-PLA)for rc jet frame,3D printed,1,30.00,30.00,,,Grant,
+Free,Shipping,1,0.00,0.00,,,Grant,
+Camera+vtx,Part,1,35.00,35.00,https://a.aliexpress.com/_c4o0CEdP,,Grant,
+Total,,,,222.83,,,,
